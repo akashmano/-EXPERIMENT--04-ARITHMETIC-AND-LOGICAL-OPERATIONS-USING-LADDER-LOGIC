@@ -1,8 +1,6 @@
 # EXPERIMENT--04-ARITHMETIC-AND-LOGICAL-OPERATIONS-USING-LADDER-LOGIC
-#  NAME:
-# REGISTER NUMBER:
-# DEPARTMENT:
-# YEAR:
+#  NAME: AKASH M
+# REGISTER NUMBER: 212223240003
 ## Aim:
 To understand and implement various arithmetic and logical operations in Programmable Logic Controller (PLC) ladder logic.
 
@@ -75,8 +73,15 @@ Test the arithmetic and logical operations with physical push buttons and observ
 Arithmetic Operations: Verify that the output shows correct results for addition, subtraction, multiplication, and division.
 Logical Operations: Confirm that the output behaves as expected based on the logical conditions (AND, OR, NOT).
 ##  Simulation Screenshots:
-(Add screenshots of the ladder logic and operation results in the simulation software.)
+
+### Implement this equation using arithematic operation x^3+2x^2-5x-3 = 0.
+
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/524daf42-be8d-41f8-8e5d-a2fcbc1e53c8" />
+
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/9b486206-e584-4c9e-8bda-021f4e27a4d9" />
+
+
+
 
 ## Results:
 The ladder logic programs for various arithmetic and logical operations were successfully implemented and tested. The outputs were as expected, demonstrating correct calculation and logical decision-making capabilities. This experiment illustrates the essential role of arithmetic and logical functions in automated processes.
-
